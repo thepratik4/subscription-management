@@ -1,0 +1,2 @@
+# Ignore crash dump logs and other log files
+*.log
